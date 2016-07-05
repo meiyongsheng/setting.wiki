@@ -2,7 +2,7 @@
    使用注意：（1）自己创建控制器，让控制器继承自SBaseSettingViewController；
             （2）SSettingGroup和SSettingItem中的内容可以自己定制；如需自行定制，请阅读懂代码之后再做相应的修改
             （3）在控制器中如需实时更新数据源，在调用时候千万不要忘记使用下面的代码
-                if (add) {
+                if (add) {![](/Users/wh15113030/Desktop/A13FA2B7-0886-4BB1-8FCA-045FFDF1A7FD.png)
                     [self.allGroups  addObject:group];
                  } else {
                   [self.allGroups replaceObjectAtIndex:0 withObject:group];
